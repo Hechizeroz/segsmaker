@@ -146,7 +146,7 @@ def _symlinks(M):
 def _reqs(W, M):
     CD(W)
 
-    if ui != 'SwarmUI': pull(f'https://github.com/gutris1/segsmaker {ui.lower()} {W}')
+    if ui != 'SwarmUI': pull(f'https://github.com/Hechizeroz/segsmaker {ui.lower()} {W}')
 
     else:
         M.mkdir(parents=True, exist_ok=True)
@@ -175,15 +175,15 @@ def _reqs(W, M):
     u = M / 'upscale_models' if ui in ['ComfyUI', 'SwarmUI'] else M / 'ESRGAN'
 
     upscalers = [
-        f'https://huggingface.co/gutris1/webui/resolve/main/misc/4x-UltraSharp.pth {u}',
+        # f'https://huggingface.co/gutris1/webui/resolve/main/misc/4x-UltraSharp.pth {u}',
         f'https://huggingface.co/gutris1/webui/resolve/main/misc/4x-AnimeSharp.pth {u}',
-        f'https://huggingface.co/gutris1/webui/resolve/main/misc/4x_NMKD-Superscale-SP_178000_G.pth {u}',
-        f'https://huggingface.co/uwg/upscaler/resolve/main/ESRGAN/8x_NMKD-Superscale_150000_G.pth {u}',
-        f'https://huggingface.co/gutris1/webui/resolve/main/misc/4x_RealisticRescaler_100000_G.pth {u}',
-        f'https://huggingface.co/gutris1/webui/resolve/main/misc/8x_RealESRGAN.pth {u}',
-        f'https://huggingface.co/gutris1/webui/resolve/main/misc/4x_foolhardy_Remacri.pth {u}',
-        f'https://huggingface.co/subby2006/NMKD-YandereNeoXL/resolve/main/4x_NMKD-YandereNeoXL_200k.pth {u}',
-        f'https://huggingface.co/subby2006/NMKD-UltraYandere/resolve/main/4x_NMKD-UltraYandere_300k.pth {u}'
+        # f'https://huggingface.co/gutris1/webui/resolve/main/misc/4x_NMKD-Superscale-SP_178000_G.pth {u}',
+        # f'https://huggingface.co/uwg/upscaler/resolve/main/ESRGAN/8x_NMKD-Superscale_150000_G.pth {u}',
+        # f'https://huggingface.co/gutris1/webui/resolve/main/misc/4x_RealisticRescaler_100000_G.pth {u}',
+        # f'https://huggingface.co/gutris1/webui/resolve/main/misc/8x_RealESRGAN.pth {u}',
+        # f'https://huggingface.co/gutris1/webui/resolve/main/misc/4x_foolhardy_Remacri.pth {u}',
+        # f'https://huggingface.co/subby2006/NMKD-YandereNeoXL/resolve/main/4x_NMKD-YandereNeoXL_200k.pth {u}',
+        # f'https://huggingface.co/subby2006/NMKD-UltraYandere/resolve/main/4x_NMKD-UltraYandere_300k.pth {u}'
     ]
 
     line = scripts + upscalers
@@ -245,7 +245,7 @@ def _setup():
                 say(f"<br><b>【{{red}} {ui.replace('-', ' ')} — Extensions{{d}} 】{{red}}</b>")
                 clone(str(WEBUI / 'asd/extension.txt'))
 
-                if KAGGLE: clone('https://github.com/gutris1/sd-image-encryption')
+                if KAGGLE: clone('https://github.com/Hechizeroz/sd-image-encryption')
 
         say('<br><b>【{red} Done{d} 】{red}</b>')
         tempe()
@@ -280,7 +280,7 @@ def _scripts():
 
     for scripts in [nenen, melon, uid, MRK]: get_ipython().run_line_magic('run', str(scripts))
 
-G = 'https://raw.githubusercontent.com/gutris1/segsmaker/main'
+G = 'https://raw.githubusercontent.com/Hechizeroz/segsmaker/main'
 
 USR = Path('/usr/bin')
 STR = Path('/root/.ipython/profile_default/startup')
