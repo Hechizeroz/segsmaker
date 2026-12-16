@@ -168,3 +168,17 @@ span.svelte-s1r2yt {
   padding: 0 !important;
   margin: 0 !important;
 }
+
+/* Gradio 6: quitar tope 70vh en galería y centrar */
+.gradio-gallery .preview img,
+.gradio-gallery .grid-container img {
+  max-height: none !important;
+  object-fit: contain !important;
+}
+
+#txt2img_gallery .preview button,
+#img2img_gallery .preview button {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
