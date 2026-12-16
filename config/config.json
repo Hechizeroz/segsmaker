@@ -14,9 +14,7 @@
     "grid_format": "png",
     "quicksettings_list": [
         "sd_model_checkpoint",
-        "sd_vae",
-        "randn_source",
-        "emphasis"
+        "sd_vae"
     ],
     "ui_tab_order": [
         "txt2img",
@@ -29,6 +27,10 @@
     "hidden_tabs": [
         "PNG Info",
         "Train",
-        "Checkpoint Merger"
+        "Checkpoint Merger",
+        "Video",
+        "Audio",
+        "Presets",
+        "3D"
     ]
 }
