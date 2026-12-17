@@ -3,7 +3,7 @@ https://github.com/zanllp/sd-webui-infinite-image-browsing
 https://github.com/eduardoabreu81/sd-webui-tagcomplete-neo
 https://github.com/Coyote-A/ultimate-upscale-for-automatic1111
 https://github.com/gutris1/sd-hub
-https://github.com/gutris1/sd-image-info
+https://github.com/Hechizeroz/sd-image-info
 https://github.com/gutris1/sd-image-viewer
 https://github.com/gutris1/sd-image-scripts
 https://github.com/gutris1/sd-webui-misc
