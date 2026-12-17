@@ -1,6 +1,6 @@
 https://github.com/Bing-su/adetailer 4-adetailer
 https://github.com/zanllp/sd-webui-infinite-image-browsing
-https://github.com/DominikDoom/a1111-sd-webui-tagcomplete
+https://github.com/eduardoabreu81/sd-webui-tagcomplete-neo
 https://github.com/Coyote-A/ultimate-upscale-for-automatic1111
 https://github.com/gutris1/sd-hub
 https://github.com/gutris1/sd-image-info
